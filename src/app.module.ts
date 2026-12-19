@@ -22,9 +22,10 @@ import { EventsModule } from './events/events.module.js';
 import { NotificationsModule } from './notifications/notifications.module.js';
 import { IntegrationsModule } from './integrations/integrations.module.js';
 import { AnalyticalReportingModule } from './analytical-reporting/analytical-reporting.module.js';
+import { HealthModule } from './health/health.module.js';
 
 @Module({
-  imports: [CommonModule, ConfigModule, DatabaseModule, AuditModule, AuthModule, TenantsModule, OperatorsModule, ParcelsModule, TrackingModule, SlasModule, LicensingModule, FeesModule, TariffsModule, RevenueAssuranceModule, ComplianceRiskModule, ComplaintsModule, SatisfactionModule, EventsModule, NotificationsModule, IntegrationsModule, AnalyticalReportingModule],
+  imports: [CommonModule, ConfigModule, DatabaseModule, AuditModule, AuthModule, TenantsModule, OperatorsModule, ParcelsModule, TrackingModule, SlasModule, LicensingModule, FeesModule, TariffsModule, RevenueAssuranceModule, ComplianceRiskModule, ComplaintsModule, SatisfactionModule, EventsModule, NotificationsModule, IntegrationsModule, AnalyticalReportingModule, HealthModule],
   controllers: [AppController],
   providers: [AppService],
 })
